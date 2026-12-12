@@ -1,0 +1,317 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aisha Hassan Mohamed | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #faf8ff;
+    color: #302344;
+    line-height: 1.7;
+}
+
+header {
+    background: #302044;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #d6a8ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+}
+
+nav a:hover {
+    color: #d6a8ff;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #eee3ff, #f9f5ff);
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.welcome {
+    color: #8054a8;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #8054a8;
+}
+
+.hero h2 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.button {
+    display: inline-block;
+    background: #8054a8;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.button:hover {
+    background: #593777;
+}
+
+section:not(.hero) {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #593777;
+}
+
+#about p {
+    max-width: 750px;
+    margin: auto;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    width: 230px;
+    box-shadow: 0 4px 15px rgba(70,40,100,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card h3 {
+    color: #8054a8;
+    margin-bottom: 10px;
+}
+
+#projects {
+    background: #f0e9fa;
+}
+
+.email {
+    margin-top: 15px;
+    color: #8054a8;
+}
+
+footer {
+    background: #302044;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero h2 {
+        font-size: 18px;
+    }
+
+    section:not(.hero) {
+        padding: 50px 20px;
+    }
+
+    .card {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="#home" class="logo">Aisha<span>.</span></a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hello, I'm <span>Aisha Hassan</span></h1>
+
+        <h2>Student | Writer | Creative Designer</h2>
+
+        <p>
+            I love learning, reading, writing and exploring
+            new ideas through creativity and technology.
+        </p>
+
+        <a href="#about" class="button">Discover More</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <p>
+        My name is Aisha Hassan Mohamed.
+        I am a student with a passion for knowledge,
+        literature, writing and technology.
+        I enjoy learning new skills, developing creative
+        ideas and working towards my future goals.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>HTML</h3>
+            <p>Building website structures.</p>
+        </div>
+
+        <div class="card">
+            <h3>CSS</h3>
+            <p>Designing beautiful websites.</p>
+        </div>
+
+        <div class="card">
+            <h3>Writing</h3>
+            <p>Creative and reflective writing.</p>
+        </div>
+
+        <div class="card">
+            <h3>Graphic Design</h3>
+            <p>Creating digital designs.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>My Book</h3>
+            <p>Qarniga 21aad: Dunidii Isbedelka iyo Aadanaha Lumay.</p>
+        </div>
+
+        <div class="card">
+            <h3>AUREVA DESIGN HOUSE</h3>
+            <p>A creative brand focused on digital design.</p>
+        </div>
+
+        <div class="card">
+            <h3>Personal Portfolio</h3>
+            <p>My first personal website.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <p>I'd love to hear from you!</p>
+
+    <a href="mailto:ayshuhassan9@gmail.com" class="button">
+        Send Me an Email
+    </a>
+
+    <p class="email">ayshuhassan9@gmail.com</p>
+</section>
+
+</main>
+
+<footer>
+    <p>© <span id="year"></span> Aisha Hassan Mohamed. All Rights Reserved.</p>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+console.log("Welcome to Aisha's Portfolio Website!");
+</script>
+
+</body>
+</html>
+```
